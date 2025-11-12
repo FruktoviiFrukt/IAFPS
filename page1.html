@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presidents of the USA</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1E2A38;
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* Главный блок */
+    .hero {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      background-color: #2E3E57;
+    }
+
+    /* Фоновые изображения */
+    .hero::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 1500px;
+      height: 800px;
+      background: url("most.png") center bottom no-repeat;
+      /* background-size: cover; */
+      background-size:1500px 500px;
+      z-index: 1;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: 0%;
+      right: 0%;
+      width: 250px;
+      height: 100%;
+      background: url("svoboda.png") no-repeat;
+      /* background-size: contain; */
+      background-size:250px 680px;
+      z-index: 2;
+    }
+
+    /* Центрирование содержимого */
+    .overlay {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* Поисковая строка */
+    .search-container {
+      display: flex;
+      align-items: center;
+      background-color: #1E2A38;
+      border: 1px solid #D72638;
+      border-radius: 50px;
+      padding: 12px 24px;
+      width: 500px;
+      box-shadow: 0 0 15px rgba(179, 25, 66, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .search-container input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #FFFFFF;
+      font-size: 16px;
+    }
+
+    .search-container input::placeholder {
+      color: #CCCCCC;
+    }
+
+    .search-container button {
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .search-container .icon {
+      color: #D72638;
+      font-size: 22px;
+    }
+
+    .search-container:hover {
+      box-shadow: 0 0 25px rgba(179, 25, 66, 0.7);
+      transform: scale(1.02);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="overlay">
+      <div class="search-container">
+        <input type="text" placeholder="Searcing..." />
+        <button onclick="window.location.href='page2.html'">
+          <span class="icon">🔍</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>details</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #2E3E57;
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+    }
+        .stars {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .star {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 20px;
+        }
+
+    /* Фон со звёздами */
+    /* .page {
+      background: url("star.png") repeat;
+      background-size: 80px;
+      min-height: 100vh;
+      padding: 40px;
+    } */
+
+    /* Поиск сверху */
+    .search-container {
+      display: flex;
+      align-items: center;
+      background-color: #1E2A38;
+      border: 1px solid #D72638;
+      border-radius: 50px;
+      padding: 12px 24px;
+      width: 70%;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      box-shadow: 0 0 15px rgba(179, 25, 66, 0.4);
+    }
+
+    .search-container input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #FFFFFF;
+      font-size: 16px;
+    }
+
+    .search-container input::placeholder {
+      color: #CCCCCC;
+    }
+
+    .search-container button {
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .search-container .icon {
+      color: #D72638;
+      font-size: 22px;
+    }
+
+    /* Контент */
+    .article {
+      background-color: #1E2A38;
+      border-radius: 10px;
+      padding: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .article h1 {
+      text-align: center;
+      color: #FFFFFF;
+      margin-bottom: 30px;
+    }
+
+    .article p {
+      color: #CCCCCC;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="search-container">
+      <input type="text" placeholder="Searcing..." />
+      <button onclick="window.location.href='page2.html'">
+        <span class="icon">🔍</span>
+      </button>
+    </div>
+   <div class="stars">
+            <div class="star" style="top: 10%; left: 5%;">★</div>
+            <div class="star" style="top: 10%; left: 12%;">★</div>
+            <div class="star" style="top: 10%; left: 19%;">★</div>
+            <div class="star" style="top: 10%; left: 26%;">★</div>
+            <div class="star" style="top: 10%; left: 33%;">★</div>
+            <div class="star" style="top: 10%; left: 40%;">★</div>
+            <div class="star" style="top: 10%; left: 47%;">★</div>
+            <div class="star" style="top: 10%; left: 54%;">★</div>
+            <div class="star" style="top: 10%; left: 61%;">★</div>
+            <div class="star" style="top: 10%; left: 68%;">★</div>
+            <div class="star" style="top: 10%; left: 75%;">★</div>
+            <div class="star" style="top: 10%; left: 82%;">★</div>
+            <div class="star" style="top: 10%; left: 89%;">★</div>
+            <div class="star" style="top: 10%; left: 95%;">★</div>
+            
+            <div class="star" style="top: 95%; left: 5%;">★</div>
+            <div class="star" style="top: 95%; left: 12%;">★</div>
+            <div class="star" style="top: 95%; left: 19%;">★</div>
+            <div class="star" style="top: 95%; left: 26%;">★</div>
+            <div class="star" style="top: 95%; left: 33%;">★</div>
+            <div class="star" style="top: 95%; left: 40%;">★</div>
+            <div class="star" style="top: 95%; left: 47%;">★</div>
+            <div class="star" style="top: 95%; left: 54%;">★</div>
+            <div class="star" style="top: 95%; left: 61%;">★</div>
+            <div class="star" style="top: 95%; left: 68%;">★</div>
+            <div class="star" style="top: 95%; left: 75%;">★</div>
+            <div class="star" style="top: 95%; left: 82%;">★</div>
+            <div class="star" style="top: 95%; left: 89%;">★</div>
+            <div class="star" style="top: 95%; left: 95%;">★</div>
+            
+            <div class="star" style="top: 20%; left: 2%; font-size: 30px;">★</div>
+            <div class="star" style="top: 20%; left: 95%; font-size: 30px;">★</div>
+            <div class="star" style="top: 80%; left: 2%; font-size: 30px;">★</div>
+            <div class="star" style="top: 80%; left: 95%; font-size: 30px;">★</div>
+     </div>
+
+    <div class="article">
+      <h1>Lorem ipsum dolor sit amet, consectetur adipiscing elit</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Integer accumsan, augue ut volutpat facilisis, ex elit sollicitudin augue, quis vehicula eros nisi ut leo.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
